@@ -9,3 +9,5 @@
 * David Kratochvíl
 * Lukáš Linhart
 * Martin Štefanko
+
+[Advisors](Advisors)
