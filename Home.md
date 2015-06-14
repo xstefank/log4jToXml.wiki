@@ -13,5 +13,5 @@
 [Advisors](Advisors)
 
 ###Status
-Development
-14-Jun-15 - finalizing project
+* Development
+* 14-Jun-15 - finalizing project
