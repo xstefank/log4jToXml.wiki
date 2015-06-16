@@ -12,6 +12,9 @@
 
 [Advisors](Advisors)
 
-###Status
+### Status
 * Development
 * 14-Jun-15 - finalizing project
+
+### Javadoc
+[javadoc](http://xstefank.github.io/log4jToXml/apidocs/index.html)
